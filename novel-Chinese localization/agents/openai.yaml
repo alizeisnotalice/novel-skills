@@ -1,0 +1,4 @@
+interface:
+  display_name: "轻小说汉化器"
+  short_description: "把日文轻小说逐章汉化为简体中文TXT，自动维护术语表并合并全本"
+  default_prompt: "使用 $novel-hanhua 把《小说名》汉化为简体中文，逐章输出到汉化文件夹并合并全本"
